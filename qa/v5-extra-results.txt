@@ -1,0 +1,5 @@
+opening completed automatically
+autoplay advanced 01 / 05 02 / 05
+all tiles switched
+pointer lighting verified True
+mobile touch passed

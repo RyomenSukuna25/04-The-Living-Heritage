@@ -1,0 +1,10 @@
+{'width': 1440, 'checks': 'folio, mosaic selection and ripple, accordion, gallery/menu', 'overflow': {'scroll': 1440, 'client': 1440, 'missing': 0}, 'errors': []}
+{'width': 390, 'checks': 'folio, mosaic selection and ripple, accordion, gallery/menu', 'overflow': {'scroll': 390, 'client': 390, 'missing': 0}, 'errors': []}
+{'width': 768, 'checks': 'folio, mosaic selection and ripple, accordion, gallery/menu', 'overflow': {'scroll': 768, 'client': 768, 'missing': 0}, 'errors': []}
+{'width': 320, 'checks': 'folio, mosaic selection and ripple, accordion, gallery/menu', 'overflow': {'scroll': 320, 'client': 320, 'missing': 0}, 'errors': []}
+{'width': 1920, 'checks': 'layout/assets/errors', 'overflow': {'scroll': 1920, 'client': 1920, 'missing': 0}, 'errors': []}
+{'width': 1280, 'checks': 'layout/assets/errors', 'overflow': {'scroll': 1280, 'client': 1280, 'missing': 0}, 'errors': []}
+{'width': 1024, 'checks': 'layout/assets/errors', 'overflow': {'scroll': 1024, 'client': 1024, 'missing': 0}, 'errors': []}
+{'width': 430, 'checks': 'layout/assets/errors', 'overflow': {'scroll': 430, 'client': 430, 'missing': 0}, 'errors': []}
+{'width': 360, 'checks': 'layout/assets/errors', 'overflow': {'scroll': 360, 'client': 360, 'missing': 0}, 'errors': []}
+reduced motion passed
